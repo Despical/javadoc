@@ -784,6 +784,20 @@
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/menu/spectator/package-summary.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/menu/stats/StatsMenu.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/menu/stats/package-summary.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/ArenaMusicSettings.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/ArenaSongValidator.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/DefaultSongSeeder.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/MusicPhase.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/MusicTransitionPolicy.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/Radio.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/SongCatalog.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/SongPreviewer.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/impl/EmptyRadio.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/impl/NBAPIRadio.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/impl/NbsSongLibrary.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/impl/NbsSongPreviewer.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/impl/package-summary.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/music/package-summary.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/option/BooleanOption.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/option/ConfigOption.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/option/ConfigOptions.html</loc></url>
@@ -792,6 +806,10 @@
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/package-summary.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/papi/PlaceholderManager.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/papi/package-summary.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/rewards/RewardManager.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/rewards/RewardType.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/rewards/RoundRewards.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/rewards/package-summary.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/scoreboard/ScoreboardManager.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/scoreboard/formatter/GlobalFormatter.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/scoreboard/formatter/LineFormatter.html</loc></url>
@@ -802,6 +820,7 @@
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/SetupPage.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/package-summary.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/pages/LocationsPage.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/pages/MusicSettingsPage.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/pages/PlayerAmountsPage.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/pages/PlayerSettingsPage.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/pages/PotionEffectSelectionPage.html</loc></url>
@@ -809,6 +828,7 @@
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/pages/ResetArenaRecordsConfirmationPage.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/pages/SelectedPotionEffectsPage.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/pages/SetupHomePage.html</loc></url>
+  <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/pages/SongSelectionPage.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/setup/pages/package-summary.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/sign/ArenaSign.html</loc></url>
   <url><loc>https://javadoc.despical.dev/tnt-run/dev/despical/tntrun/sign/ArenaSignEvents.html</loc></url>

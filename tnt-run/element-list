@@ -21,8 +21,11 @@ dev.despical.tntrun.leaderboard
 dev.despical.tntrun.menu
 dev.despical.tntrun.menu.spectator
 dev.despical.tntrun.menu.stats
+dev.despical.tntrun.music
+dev.despical.tntrun.music.impl
 dev.despical.tntrun.option
 dev.despical.tntrun.papi
+dev.despical.tntrun.rewards
 dev.despical.tntrun.scoreboard
 dev.despical.tntrun.scoreboard.formatter
 dev.despical.tntrun.setup
