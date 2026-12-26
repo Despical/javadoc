@@ -70,8 +70,9 @@ for (const project of projects) {
     }
 }
 
-writeFileSync(join(siteDir, "index.html"), renderIndex(projects));
-console.log(`Generated sitemap with ${writeSeo(siteDir, projects)} documentation URLs.`);
+const {count, landingPages} = writeSeo(siteDir, projects);
+writeFileSync(join(siteDir, "index.html"), renderIndex(projects, landingPages));
+console.log(`Generated sitemap with ${count} documentation URLs.`);
 
 function validateProject(project) {
     const missing = ["slug", "title", "repo"].filter((key) => !project[key]);
