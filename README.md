@@ -26,6 +26,7 @@ Central website for generated API documentation for Despical's open source proje
 ## Projects
 
 * [TNTRun](https://javadoc.despical.dev/tnt-run/)
+* [OITC](https://javadoc.despical.dev/one-in-the-chamber/)
 * [WhackMe](https://javadoc.despical.dev/whack-me/)
 * [KOTL](https://javadoc.despical.dev/kotl/)
 * [CommandFramework](https://javadoc.despical.dev/command-framework/)

@@ -13,6 +13,22 @@
     "modrinth": "https://modrinth.com/plugin/tnt-run-minigame"
   },
   {
+    "slug": "one-in-the-chamber",
+    "title": "OITC",
+    "repo": "https://github.com/Despical/OITC.git",
+    "spigot": "https://www.spigotmc.org/resources/81185/",
+    "branch": "main",
+    "javadoc": {
+      "task": "javadoc",
+      "directory": "build/docs/javadoc"
+    },
+    "category": "Plugins",
+    "description": "One in the Chamber is an archery minigame where every kill earns another arrow. Listen for kills, join attempts, round transitions, results and statistic changes.",
+    "monogram": "Oc",
+    "order": 14,
+    "icon": "./assets/projects/one-in-the-chamber.svg"
+  },
+  {
     "slug": "whack-me",
     "title": "WhackMe",
     "repo": "https://github.com/Despical/WhackMe.git",
