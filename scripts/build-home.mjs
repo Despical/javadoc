@@ -13,6 +13,7 @@ writeFileSync(join(root, "index.html"), page);
 writeFileSync(join(publicDir, "index.html"), page);
 copyAssets(join(root, "assets"), join(publicDir, "assets"));
 copyFileSync(join(root, "favicon.svg"), join(publicDir, "favicon.svg"));
+copyFileSync(join(root, "favicon.ico"), join(publicDir, "favicon.ico"));
 for (const file of ["sitemap.xml", "robots.txt"]) copyFileSync(join(root, file), join(publicDir, file));
 console.log(`Built homepage for ${projects.length} projects without refreshing project documentation.`);
 

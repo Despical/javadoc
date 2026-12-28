@@ -32,3 +32,20 @@ test("Javadoc builds preserve redirects and canonicalize each document exactly o
         }
     }
 });
+
+test("legacy stylesheet imports resolve with bundled fonts and their license", t => {
+    const dir = mkdtempSync(join(tmpdir(), "javadoc-fonts-"));
+    t.after(() => rmSync(dir, {recursive: true, force: true}));
+    for (const path of ["kotl/resource-files/fonts", "kotl/legal", "legacy/resources", "modern"]) {
+        mkdirSync(join(dir, path), {recursive: true});
+    }
+    const projects = [{slug: "legacy"}, {slug: "modern"}];
+    for (const {slug} of projects) writeFileSync(join(dir, slug, "index.html"), "<head></head>");
+    writeFileSync(join(dir, "legacy/stylesheet.css"), "@import url('resources/fonts/dejavu.css');");
+    writeFileSync(join(dir, "kotl/resource-files/fonts/dejavu.css"), "font");
+    writeFileSync(join(dir, "kotl/legal/dejavufonts.md"), "license");
+    writeSeo(dir, projects);
+    assert.equal(readFileSync(join(dir, "legacy/resources/fonts/dejavu.css"), "utf8"), "font");
+    assert.equal(readFileSync(join(dir, "legacy/legal/dejavufonts.md"), "utf8"), "license");
+    assert.throws(() => readFileSync(join(dir, "modern/resources/fonts/dejavu.css")), {code: "ENOENT"});
+});

@@ -1,13 +1,28 @@
-import {readdirSync, readFileSync, writeFileSync} from "node:fs";
+import {cpSync, existsSync, readdirSync, readFileSync, writeFileSync} from "node:fs";
 import {join, relative} from "node:path";
 
 const origin = "https://javadoc.despical.dev/";
+
+// Some legacy Javadoc branches publish the CSS import but omit the font bundle.
+// Reuse a complete set already shipped by the checked-in JDK documentation.
+function restoreFonts(siteDir, dir) {
+    const css = join(dir, "stylesheet.css");
+    const fonts = join(dir, "resources", "fonts");
+    if (!existsSync(css) || existsSync(join(fonts, "dejavu.css"))) return;
+    if (!readFileSync(css, "utf8").includes("resources/fonts/dejavu.css")) return;
+
+    const reference = join(siteDir, "kotl");
+    cpSync(join(reference, "resource-files", "fonts"), fonts, {recursive: true});
+    cpSync(join(reference, "legal", "dejavufonts.md"), join(dir, "legal", "dejavufonts.md"));
+}
 
 export function writeSeo(siteDir, projects) {
     const urls = new Set([origin]);
     const redirects = new Map();
     for (const project of projects) {
-        collect(join(siteDir, project.slug));
+        const dir = join(siteDir, project.slug);
+        restoreFonts(siteDir, dir);
+        collect(dir);
     }
     // Some single-module and single-package Javadocs start on a redirect stub.
     // Keep that stub for existing bookmarks, but link directly to the final page.

@@ -14,6 +14,7 @@ mkdirSync(siteDir, {recursive: true});
 writeFileSync(join(siteDir, ".nojekyll"), "");
 writeFileSync(join(siteDir, "CNAME"), "javadoc.despical.dev\n");
 copyFileSync(join(root, "favicon.svg"), join(siteDir, "favicon.svg"));
+copyFileSync(join(root, "favicon.ico"), join(siteDir, "favicon.ico"));
 copyDirectoryContents(join(root, "assets"), join(siteDir, "assets"));
 
 for (const project of projects) {
